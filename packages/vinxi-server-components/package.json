@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "vinxi": "^0.5.5",
-    "vitest": "^0.28.5"
+    "vitest": "^4.1.0"
   },
   "peerDependencies": {
     "vinxi": "^0.5.5"
