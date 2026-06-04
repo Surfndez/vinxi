@@ -12,7 +12,7 @@
     "@vinxi/react": "workspace:*",
     "@vitejs/plugin-react": "^4.0.4",
     "@vinxi/server-functions": "workspace:*",
-    "path-to-regexp": "^6.2.1",
+    "path-to-regexp": "^6.2.2",
     "react": "0.0.0-experimental-035a41c4e-20230704",
     "react-dom": "0.0.0-experimental-035a41c4e-20230704",
     "vinxi": "workspace:*"

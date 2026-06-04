@@ -11,7 +11,7 @@
   "dependencies": {
     "@picocss/pico": "^1.5.10",
     "@vinxi/react": "0.2.5",
-    "path-to-regexp": "^6.2.1",
+    "path-to-regexp": "^6.2.2",
     "react": "0.0.0-experimental-035a41c4e-20230704",
     "react-dom": "0.0.0-experimental-035a41c4e-20230704",
     "wouter": "^2.11.0"
